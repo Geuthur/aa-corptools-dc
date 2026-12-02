@@ -57,7 +57,7 @@ Section Order:
 - The Manage Doctrines table actions (skills, edit, delete) are now an icon `ButtonGroup` with tooltips, like in aa-fenrir; behavior is unchanged
 - [CHANGE] `managers/general_manager.py` renamed to `managers/general.py`, like in the other apps. Import `from corptools_doctrine.managers.general import GeneralManager`; behavior is unchanged
 - The API, the menu hook and the access querysets check permissions only through `General.objects` (`has_basic_access`, `has_corp_access`, `has_alliance_access`, `has_manage_access`, `has_management_access`, `has_admin_access`) instead of `user.has_perm` and `is_superuser`. Behavior is unchanged.
-- CI: checks run only on pull requests and pushes to `master`, the PyPI build test only on pull requests
+- CI: checks run only on pull requests and pushes to `master`, the PyPI build test only on releases
 
 ### Added
 
