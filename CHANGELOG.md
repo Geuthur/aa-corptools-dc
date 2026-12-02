@@ -59,6 +59,7 @@ Section Order:
 - The API, the menu hook and the access querysets check permissions only through `General.objects` (`has_basic_access`, `has_corp_access`, `has_alliance_access`, `has_manage_access`, `has_management_access`, `has_admin_access`) instead of `user.has_perm` and `is_superuser`. Behavior is unchanged.
 - CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
 - CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
+- Requires Python 3.12 or newer
 
 ### Added
 
