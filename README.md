@@ -1,90 +1,98 @@
-# Corp Tools Doctrine Checker for AllianceAuth.<a name="aa-corptools-dc"></a>
+<div align="center">
 
-![Release](https://img.shields.io/pypi/v/aa-corptools-dc?label=release)
-![Licence](https://img.shields.io/github/license/geuthur/aa-corptools-dc)
-![Python](https://img.shields.io/pypi/pyversions/aa-corptools-dc)
-![Django](https://img.shields.io/pypi/frameworkversions/django/aa-corptools-dc.svg?label=django)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/Geuthur/aa-corptools-dc/master.svg)](https://results.pre-commit.ci/latest/github/Geuthur/aa-corptools-dc/master)
-[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+# 📚 AA Corp Tools Doctrine Checker
+
+**Doctrine Checker addon for [Corp Tools](https://pypi.org/project/allianceauth-corptools/) on [Alliance Auth](https://gitlab.com/allianceauth/allianceauth).**
+See which of your characters are ready for which doctrine, and which skills are still missing.
+
+[![Release](https://img.shields.io/pypi/v/aa-corptools-dc?label=release)](https://pypi.org/project/aa-corptools-dc/)
+[![Python](https://img.shields.io/pypi/pyversions/aa-corptools-dc)](https://pypi.org/project/aa-corptools-dc/)
+[![Django](https://img.shields.io/pypi/frameworkversions/django/aa-corptools-dc.svg?label=django)](https://pypi.org/project/aa-corptools-dc/)
+[![License](https://img.shields.io/github/license/geuthur/aa-corptools-dc)](LICENSE)
+<br>
 [![Checks](https://github.com/Geuthur/aa-corptools-dc/actions/workflows/autotester.yml/badge.svg)](https://github.com/Geuthur/aa-corptools-dc/actions/workflows/autotester.yml)
 [![codecov](https://codecov.io/gh/Geuthur/aa-corptools-dc/graph/badge.svg?token=YfJSsDECUm)](https://codecov.io/gh/Geuthur/aa-corptools-dc)
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/Geuthur/aa-corptools-dc/master.svg)](https://results.pre-commit.ci/latest/github/Geuthur/aa-corptools-dc/master)
 [![Translation status](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-doctrine-checker/svg-badge.svg)](https://weblate.geuthur.de/engage/allianceauth/)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W810Q5J4)
+[Features](#-features) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Permissions](#-permissions) · [Settings](#%EF%B8%8F-settings) · [Updating](#-updating) · [Translations](#-translations)
 
-A Doctrine Checker Addon for Corp Tools
+</div>
 
 ______________________________________________________________________
 
-- [AA Corp Tools Doctrine Checker](#aa-corptools-dc)
-  - [Features](#features)
-  - [Upcoming](#upcoming)
-  - [Screenshots](#screenshots)
-  - [Installation](#features)
-    - [Step 1 - Install the Package](#step1)
-    - [Step 2 - Configure Alliance Auth](#step2)
-    - [Step 3 - Add own Logger File](#step3)
-    - [Step 4 - Migration to AA](#step4)
-    - [Step 5 - Setting up Permissions](#step5)
-    - [Step 6 - (Optional) Setting up Compatibilies](#step6)
-  - [Translations](#translations)
-  - [Contributing](#contributing)
+## ✨ Features
 
-## Features<a name="features"></a>
+|     | Area                      | What you get                                                                                                                                                     |
+| :-: | :------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 👤  | **Doctrines**             | Doctrines grouped by category, showing per character whether the required skills are trained, with a character selector for alts and the list of required skills |
+| ❌  | **Missing skills**        | For every doctrine a list of the missing skills with trained and needed level, and a button that copies them as a skill plan to the clipboard                    |
+| 🏢  | **Corporation Doctrines** | Readiness of all members of a corporation, as badges or as a matrix, with search by character or alt name and a category filter                                  |
+| 🗂️  | **Overview**              | Account overview and corporation overview of everything you may see, with a link to the doctrines of each entry                                                  |
+| 🛠️  | **Manage**                | Add, edit and delete doctrines by pasting a skill plan, with category, order weight and a switch to show or hide a doctrine on the audit                         |
 
-- Corp Tools Doctrine Checker
-  - Doctrine Overview
-    - Check if Character met criteria for Doctrines
-    - Ingame supported copy clipboard skill-queue
-    - Copy Clipboard `missing` Skills
-    - Search for specific Doctrine per Search Field
-    - Filter by Category example: (Capital, Black OP Group, Mining)
-    - Account Overview
-    - Corporation Overview
-  - Doctrine Administration
-    - Simple Add Skill-Plans per Copy/Paste via Ingame Plans (copy to clipboard)
-    - Language Localized Supported (Test Phase)
-    - Doctrine Overview
-    - Order-Weight
+**Everywhere**
 
-## Upcoming<a name="upcoming"></a>
+- 🔐 Every page and every API endpoint requires `basic_access`; what a user sees beyond their own characters depends on the [permissions](#-permissions)
+- 🌍 Translated into several languages via Weblate
 
-- Detailed Modal-Overview for missing Skills
-- Display min. req and recommended skill level
-- Multi-Language Translation
+## 📸 Screenshots
 
-## Screenshots<a name="screenshots"></a>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/characters.png" alt="Characters" width="400"><br><b>Characters</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/missing.png" alt="Missing Skills" width="400"><br><b>Missing Skills</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/doctrine.png" alt="Doctrine" width="400"><br><b>Doctrine</b></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/admin.png" alt="Administration" width="400"><br><b>Administration</b></td>
+  </tr>
+</table>
 
-![Characters](https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/characters.png "Characters")
-![Missing](https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/missing.png "Missing Skills")
-![Doctrine](https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/doctrine.png "Doctrine")
-![Administration](https://raw.githubusercontent.com/geuthur/aa-corptools-dc/master/corptools_doctrine/images/admin.png "Administration")
+## 📦 Installation
 
-## Installation<a name="installation"></a>
+> [!IMPORTANT]
+> **Requirements:** Alliance Auth **5.2** or newer, Python 3.12 to 3.14 and [Corp Tools](https://pypi.org/project/allianceauth-corptools/) 2.15.2 or newer; it is installed automatically with the package.
+> The skills of the characters come from Corp Tools, so Corp Tools has to be set up and updating the characters of your members.
 
-> [!NOTE]
-> AA Corp Tools Doctrine Checker needs at least Alliance Auth v4.6.0
-> Please make sure to update your Alliance Auth before you install this APP
+### 1. Install the package
 
-### Step 1 - Install the Package<a name="step1"></a>
-
-Make sure you're in your virtual environment (venv) of your Alliance Auth then install the pakage.
+Activate the virtual environment of your Alliance Auth, then:
 
 ```shell
 pip install aa-corptools-dc
 ```
 
-### Step 2 - Configure Alliance Auth<a name="step2"></a>
+### 2. Add the apps to `local.py`
 
-Configure your Alliance Auth settings (`local.py`) as follows:
+```python
+INSTALLED_APPS += [
+    "corptools",  # skip if already installed
+    "corptools_doctrine",
+]
+```
 
-- Add `'corptools',` to `INSTALLED_APPS`
-- Add `'corptools_doctrine',` to `INSTALLED_APPS`
+The app has no scheduled tasks of its own.
 
-### Step 3 - (Optional) Add own Logger File<a name="step3"></a>
+### 3. Migrate and collect static files
 
-To set up the Logger add following code to your `local.py`
-Ensure that you have writing permission in logs folder.
+```shell
+python manage.py migrate
+python manage.py collectstatic --noinput
+```
+
+### 4. Restart Alliance Auth
+
+Restart your supervisor services (or containers) so the new app is loaded.
+
+### 5. Give permissions and add doctrines
+
+Give your members `corptools_doctrine.basic_access` (see [Permissions](#-permissions)). Users with `manage_access` then add the doctrines under **Doctrine Checker → Manage**.
+
+<details>
+<summary><b>Optional: own log file</b></summary>
+
+Make sure Alliance Auth can write to the `log` folder.
 
 ```python
 LOGGING["handlers"]["ct_doctrine_checker_file"] = {
@@ -101,40 +109,49 @@ LOGGING["loggers"]["extensions.corptools_doctrine"] = {
 }
 ```
 
-### Step 4 - Migration to AA<a name="step4"></a>
+</details>
+
+## 🔐 Permissions
+
+> [!WARNING]
+> `basic_access` is required for everything. Users with one of the other permissions but without `basic_access` get no access to the pages and the API.
+
+| Permission        | Who should get it      | Grants                                                                            |
+| :---------------- | :--------------------- | :-------------------------------------------------------------------------------- |
+| `basic_access`    | All members            | Use the app and see the doctrines and the missing skills of their own characters  |
+| `corp_access`     | Corporation leadership | Menu entry **Corporation Doctrines**; see the characters of their own corporation |
+| `alliance_access` | Alliance leadership    | See the characters of their own alliance                                          |
+| `manage_access`   | Doctrine managers      | Menu entry **Manage**: create, edit and delete doctrines                          |
+| `admin_access`    | Admins                 | See all characters and corporations; menu entry **Manage** and managing doctrines |
+
+## ⚙️ Settings
+
+All settings are optional and go into `local.py`.
+
+| Setting                          | Default              | Description                 |
+| :------------------------------- | :------------------- | :-------------------------- |
+| `AA_CORPTOOLS_DOCTRINE_APP_NAME` | `"Doctrine Checker"` | Name of the app in the menu |
+
+## 🔄 Updating
 
 ```shell
-python manage.py collectstatic
+pip install -U aa-corptools-dc
 python manage.py migrate
+python manage.py collectstatic --noinput
 ```
 
-### Step 5 - Setting up Permissions<a name="step5"></a>
+Then restart Alliance Auth. Check the [CHANGELOG](CHANGELOG.md) for breaking changes first.
 
-With the Following IDs you can set up the permissions for the AA Corp Tools Doctrine Checker
-
-| ID                | Description                                                 |                                                        |
-| :---------------- | :---------------------------------------------------------- | :----------------------------------------------------- |
-| `basic_access`    | Can access the Corp Tools Doctrine Checker.                 | All Members with the Permission can access the MADC.   |
-| `corp_access`     | Can view Characters from own Corporation.                   | Users with this can view all characters from own corp. |
-| `alliance_access` | Can view Characters from own Alliance.                      | Users with this can view all characters from own ally. |
-| `manage_access`   | Can manage this app, Corp Tools Doctrine Checker.           | Users with this permission can manage the MADC.        |
-| `admin_access`    | Gives full access to this app, Corp Tools Doctrine Checker. | Users with this permission have full access.           |
-
-### Step 6 - (Optional) Setting up Compatibilies<a name="step6"></a>
-
-The Following Settings can be setting up in the `local.py`
-
-- AA_CORPTOOLS_DOCTRINE_APP_NAME: `"YOURNAME"` - Set the name of the APP
-
-## Translations<a name="translations"></a>
+## 🌍 Translations
 
 [![Translations](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-doctrine-checker/multi-auto.svg)](https://weblate.geuthur.de/engage/allianceauth/)
 
-Help us translate this app into your language or improve existing translations. Join our team!"
+Help translate AA Corp Tools Doctrine Checker into your language on [Weblate](https://weblate.geuthur.de/engage/allianceauth/).
 
-The texts of the app live in the namespace `translation` (`frontend/i18n/<lng>/translation.json`). The shared frontend components (tables, modals, menu, loaders) come from the npm package [aa-geuthur-react](https://github.com/Geuthur/aa-geuthur-react); their texts live in the namespace `aa-geuthur-react`, the package bundles them and registers them with i18next itself, so the app neither copies nor loads them. Both are translated on Weblate, the package in its own component. Only `en` is maintained by the scanner and holds all texts; the other language files hold only real translations as Weblate writes them, and a missing key falls back to English at runtime (`fallbackLng: "en"`).
+## 🤝 Contributing
 
-## Contributing <a name="contributing"></a>
+Bug reports and ideas are welcome in the [issues](https://github.com/Geuthur/aa-corptools-dc/issues). Before a pull request, please read the [contribution guidelines](CONTRIBUTING.md).
 
-You want to improve the project?
-Please ensure you read the [contribution guidelines](https://github.com/Geuthur/aa-corptools-dc/blob/master/CONTRIBUTING.md)
+If you like the app, you can support it here:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W810Q5J4)
