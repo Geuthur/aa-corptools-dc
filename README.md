@@ -77,7 +77,7 @@ The app has no scheduled tasks of its own.
 ### 3. Migrate and collect static files
 
 ```shell
-python manage.py migrate
+python manage.py migrate corptools_doctrine
 python manage.py collectstatic --noinput
 ```
 
@@ -136,7 +136,7 @@ All settings are optional and go into `local.py`.
 
 ```shell
 pip install -U aa-corptools-dc
-python manage.py migrate
+python manage.py migrate corptools_doctrine
 python manage.py collectstatic --noinput
 ```
 
