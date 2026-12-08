@@ -39,6 +39,7 @@ Section Order:
 
 ### Changed
 
+- Requires Alliance Auth 5.5 or newer
 - README: new layout with feature table, step-by-step installation, permission and settings tables with current defaults and an update guide
 - Frontend: aa-geuthur-react 2.0.0
 - [CHANGE] `General` model gets `verbose_name` `AA-Corptools-Doctrine-Checker` like the template; only the admin label changes (migration `0005`)
