@@ -52,7 +52,7 @@ ______________________________________________________________________
 ## 📦 Installation
 
 > [!IMPORTANT]
-> **Requirements:** Alliance Auth **5.2** or newer, Python 3.12 to 3.14 and [Corp Tools](https://pypi.org/project/allianceauth-corptools/) 2.15.2 or newer; it is installed automatically with the package.
+> **Requirements:** Alliance Auth **5.5** or newer, Python 3.12 to 3.14 and [Corp Tools](https://pypi.org/project/allianceauth-corptools/) 2.15.2 or newer; it is installed automatically with the package.
 > The skills of the characters come from Corp Tools, so Corp Tools has to be set up and updating the characters of your members.
 
 ### 1. Install the package
