@@ -40,6 +40,7 @@ Section Order:
 ### Changed
 
 - Requires Alliance Auth 5.5 or newer
+- README: new layout with feature table, step-by-step installation, permission and settings tables with current defaults and an update guide
 - Frontend: aa-geuthur-react 2.0.0
 - [CHANGE] `General` model gets `verbose_name` `AA-Corptools-Doctrine-Checker` like the template; only the admin label changes (migration `0005`)
 - [CHANGE] `i18next` 27 and `react-i18next` 18: if a plural form is missing or empty (for example an empty `_few` from Weblate), `t()` now shows the `_other` form of the same language before falling back to English
