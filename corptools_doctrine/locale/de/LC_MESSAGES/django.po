@@ -6,11 +6,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AA CorpTools Doctrine\n"
-"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-corptools-dc/\n"
+"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-"
+"corptools-dc/\n"
 "POT-Creation-Date: 2026-12-08 22:39+0100\n"
 "PO-Revision-Date: 2025-12-22 08:13+0000\n"
-"Last-Translator: Weblate Admin <geuthur@users.noreply.weblate.voices-of-war.de>\n"
-"Language-Team: German <https://weblate.geuthur.de/projects/allianceauth/aa-corptools-dc/de/>\n"
+"Last-Translator: Weblate Admin <geuthur@users.noreply.weblate.voices-of-"
+"war.de>\n"
+"Language-Team: German <https://weblate.geuthur.de/projects/allianceauth/aa-"
+"corptools-dc/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,146 +21,119 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.15.1\n"
 
-#: corptools_doctrine/api/auth.py:28 corptools_doctrine/api/doctrine.py:60
-#: corptools_doctrine/api/doctrine.py:129
-#: corptools_doctrine/api/doctrine.py:218
-#: corptools_doctrine/api/doctrine.py:241
-#: corptools_doctrine/api/doctrine.py:264 corptools_doctrine/api/manage.py:66
-#: corptools_doctrine/api/manage.py:115 corptools_doctrine/api/manage.py:184
-#: corptools_doctrine/api/manage.py:253 corptools_doctrine/api/manage.py:281
-#: corptools_doctrine/api/manage.py:327
 msgid "Permission Denied"
 msgstr "Zugriff verweigert"
 
-#: corptools_doctrine/api/doctrine.py:269
-#: corptools_doctrine/api/doctrine.py:342 corptools_doctrine/api/manage.py:189
 #, fuzzy
 #| msgid "Doctrine Administration"
 msgid "Doctrine not found"
 msgstr "Doktrin Verwaltung"
 
-#: corptools_doctrine/api/general.py:35
 msgid "Doctrines"
 msgstr "Doktrinen"
 
-#: corptools_doctrine/api/general.py:43
 #, fuzzy
 #| msgid "Corporation Overview"
 msgid "Corporation Doctrines"
 msgstr "Corporation Übersicht"
 
-#: corptools_doctrine/api/general.py:50
 #, fuzzy
 #| msgid "Account Overview"
 msgid "Overview"
 msgstr "Account Übersicht"
 
-#: corptools_doctrine/api/general.py:59
 msgid "Manage"
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:136
 msgid "Your skill plan is empty. Please add skills."
 msgstr "Ihr Skill Plan ist leer. Bitte fügen Sie Skills hinzu."
 
-#: corptools_doctrine/api/manage.py:199
 msgid "Skill list with this name already exists"
 msgstr "Skill Liste mit diesem Namen existiert bereits"
 
-#: corptools_doctrine/api/manage.py:211
 #, fuzzy
 #| msgid "Ordering must be between 0 and 999"
 msgid "Order weight must be between 0 and 999"
 msgstr "Die Reihenfolge muss zwischen 0 und 999 liegen"
 
-#: corptools_doctrine/api/manage.py:265
 #, fuzzy
 #| msgid "Ordering updated successfully"
 msgid "Doctrine deleted successfully."
 msgstr "Reihenfolge erfolgreich aktualisiert"
 
-#: corptools_doctrine/api/manage.py:268
 #, fuzzy
 #| msgid "Doctrine Administration"
 msgid "Doctrine not found."
 msgstr "Doktrin Verwaltung"
 
-#: corptools_doctrine/forms.py:52
 msgid "Skill list cannot be empty."
 msgstr "Skill Liste darf nicht leer sein."
 
-#: corptools_doctrine/forms.py:75 corptools_doctrine/forms.py:85
 msgid "Line {}: Skill name cannot be empty"
 msgstr "Zeile {}: Der Name des Skills darf nicht leer sein"
 
-#: corptools_doctrine/forms.py:92
-msgid "Line {}: '{}' - Invalid format. Use 'Skill Name Level' (Level 1-5) or EVE localized format"
-msgstr "Zeile {}: ‚{}‘ – Ungültiges Format. Verwenden Sie „Skill Name Level“ (Level 1–5) oder das lokalisierte EVE-Format"
+msgid ""
+"Line {}: '{}' - Invalid format. Use 'Skill Name Level' (Level 1-5) or EVE "
+"localized format"
+msgstr ""
+"Zeile {}: ‚{}‘ – Ungültiges Format. Verwenden Sie „Skill Name Level“ (Level "
+"1–5) oder das lokalisierte EVE-Format"
 
-#: corptools_doctrine/forms.py:147
-msgid "A skill plan with the name '{}' already exists. Please choose a different name."
-msgstr "Ein Skill-Plan mit dem Namen „{}“ existiert bereits. Bitte wählen Sie einen anderen Namen."
+msgid ""
+"A skill plan with the name '{}' already exists. Please choose a different "
+"name."
+msgstr ""
+"Ein Skill-Plan mit dem Namen „{}“ existiert bereits. Bitte wählen Sie einen "
+"anderen Namen."
 
-#: corptools_doctrine/models/doctrine.py:28
 #, python-brace-format
 msgid "{skill} is not a valid skill."
 msgstr "{skill} ist kein gültiger Skill."
 
-#: corptools_doctrine/models/doctrine.py:34
 #, python-brace-format
 msgid "{skill} level must be an integer."
 msgstr "{skill} Level muss eine ganze Zahl sein."
 
-#: corptools_doctrine/models/doctrine.py:38
 #, python-brace-format
 msgid "{skill} level must be between 0 and 5."
 msgstr "{skill} Level muss zwischen 0 und 5 sein."
 
-#: corptools_doctrine/models/doctrine.py:42
 msgid "Please provide a valid skill list in JSON format."
 msgstr "Bitte geben Sie eine gültige Liste der Skills im JSON-Format an."
 
-#: corptools_doctrine/models/doctrine.py:65
 #, fuzzy
 #| msgid "Skills"
 msgid "Skill List"
 msgstr "Skills"
 
-#: corptools_doctrine/models/doctrine.py:66
 #, fuzzy
 #| msgid "If unchecked, this skill list will not be used in the skill checker."
 msgid "The skill list to be used for this skill checker."
-msgstr "Wenn diese Option nicht aktiviert ist, wird diese Skill Liste nicht im Skill Prüfer verwendet."
+msgstr ""
+"Wenn diese Option nicht aktiviert ist, wird diese Skill Liste nicht im Skill "
+"Prüfer verwendet."
 
-#: corptools_doctrine/models/doctrine.py:72
 msgid "Category"
 msgstr "Kategorie"
 
-#: corptools_doctrine/models/doctrine.py:73
 msgid "Category of the skill list, used for grouping."
 msgstr "Kategorie der Skill Liste, die zur Gruppierung verwendet wird."
 
-#: corptools_doctrine/models/general.py:22
 msgid "Can access this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:25
 msgid "Can view Characters from own Corporation, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:29
 msgid "Can view Characters from own Alliance, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:31
 msgid "Can manage this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:34
 msgid "Gives full access to this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/views.py:24
 msgid "Doctrine Checker"
 msgstr "Doktrin Prüfer"
 
@@ -212,11 +188,19 @@ msgstr "Doktrin Prüfer"
 #~ msgid "Character Base Skill Checks"
 #~ msgstr "Charakterbasierte Skill Prüfung"
 
-#~ msgid "Basic skills required to <b>sit in the hull</b> and <b>fit the modules</b>."
-#~ msgstr "Grundlegende Skills, die erforderlich sind, um <b>im Rumpf zu sitzen</b> und <b>die Module einzubauen</b>."
+#~ msgid ""
+#~ "Basic skills required to <b>sit in the hull</b> and <b>fit the modules</"
+#~ "b>."
+#~ msgstr ""
+#~ "Grundlegende Skills, die erforderlich sind, um <b>im Rumpf zu sitzen</b> "
+#~ "und <b>die Module einzubauen</b>."
 
-#~ msgid "Extra skills <b>will</b> be required to use this fitting properly in fleets"
-#~ msgstr "Um dieses Fitting in Flotten richtig fliegen zu können, <b>sind zusätzliche Fähigkeiten erforderlich.</b>"
+#~ msgid ""
+#~ "Extra skills <b>will</b> be required to use this fitting properly in "
+#~ "fleets"
+#~ msgstr ""
+#~ "Um dieses Fitting in Flotten richtig fliegen zu können, <b>sind "
+#~ "zusätzliche Fähigkeiten erforderlich.</b>"
 
 #~ msgid "Base Skills Required"
 #~ msgstr "Erforderliche Grund Skills"
@@ -257,11 +241,17 @@ msgstr "Doktrin Prüfer"
 #~ msgid "There was an error with your skill plan: "
 #~ msgstr "Es ist ein Fehler bei Ihrem Skill-Plan aufgetreten: "
 
-#~ msgid "There was an error with your skill plan. Please check the form and try again."
-#~ msgstr "Es ist ein Fehler bei Ihrem Skill-Plan aufgetreten. Bitte überprüfen Sie das Formular und versuchen Sie es erneut."
+#~ msgid ""
+#~ "There was an error with your skill plan. Please check the form and try "
+#~ "again."
+#~ msgstr ""
+#~ "Es ist ein Fehler bei Ihrem Skill-Plan aufgetreten. Bitte überprüfen Sie "
+#~ "das Formular und versuchen Sie es erneut."
 
 #~ msgid "There was an error processing your request. Please try again."
-#~ msgstr "Bei der Bearbeitung Ihrer Anfrage ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+#~ msgstr ""
+#~ "Bei der Bearbeitung Ihrer Anfrage ist ein Fehler aufgetreten. Bitte "
+#~ "versuchen Sie es erneut."
 
 #~ msgid "Invalid Method"
 #~ msgstr "Ungültige methode"
