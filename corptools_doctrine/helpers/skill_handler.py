@@ -3,11 +3,10 @@ from collections import defaultdict
 from time import perf_counter
 
 # Django
-from django.contrib.auth.models import User
-from django.db.models import QuerySet
+from django.db.models import Model, QuerySet
 
 # Alliance Auth
-from allianceauth.authentication.models import CharacterOwnership
+from allianceauth.authentication.models import CharacterOwnership, User
 
 # Alliance Auth (External Libs)
 from corptools.models.audits import CharacterAudit
@@ -210,7 +209,7 @@ class SkillListHandler:
         """Get the skill list for multiple users using bulk queries."""
         endpoint_started = perf_counter()
 
-        user_ids = [u.id if isinstance(u, User) else int(u) for u in users]
+        user_ids = [u.pk if isinstance(u, Model) else int(u) for u in users]
         if not user_ids:
             return {}
 
