@@ -28,14 +28,6 @@ Section Order:
 
 <!-- Your changes go here -->
 
-### Added
-
-- Test: the English translation template must not contain `_plural` keys or a plain key next to its `_one`/`_other` forms (Weblate reports them as duplicate strings)
-
-### Fixed
-
-- [FIX] Log entries show the calling module again (e.g. `corptools_doctrine.tasks`) instead of `corptools_doctrine.providers` for every message: `AppLogger` names each entry after the module it comes from
-
 ## [2.0.0] - 2026-12-09
 
 > [!WARNING]
@@ -45,6 +37,7 @@ Section Order:
 
 - The `menu/` endpoint can deliver `badge` and `has_errors` per link (both optional), as defined by the contract of aa-geuthur-react
 - Tests: new tox environment `allianceauth-development` (`make tox-tests-development`) and non-blocking CI job "AA Development" against Alliance Auth 6 / Django 6
+- Test: the English translation template must not contain `_plural` keys or a plain key next to its `_one`/`_other` forms (Weblate reports them as duplicate strings)
 
 ### Fixed
 
@@ -54,6 +47,7 @@ Section Order:
 - ESI client raising `AttributeError` with `DEBUG=False` because of an empty operations filter; it now uses the public `GetStatus` operation
 - `make coverage` exits with the status of the test run instead of 0 when tests fail
 - Security (dev only): cross-spawn 7.1.2, minimatch 11, zod 4.6.7, ajv 8.20.0 and vitest 4.1.12
+- Log entries show the calling module again (e.g. `corptools_doctrine.tasks`) instead of `corptools_doctrine.providers` for every message: `AppLogger` names each entry after the module it comes from
 
 ### Changed
 
