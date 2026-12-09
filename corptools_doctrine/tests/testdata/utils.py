@@ -1,7 +1,5 @@
-# Django
-from django.contrib.auth.models import User
-
 # Alliance Auth
+from allianceauth.authentication.models import User
 from allianceauth.eveonline.models import EveCharacter
 
 # Alliance Auth (External Libs)
