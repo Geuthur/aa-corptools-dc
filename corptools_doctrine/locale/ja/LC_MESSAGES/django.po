@@ -7,7 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AA CorpTools Doctrine\n"
-"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-corptools-dc/\n"
+"Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-"
+"corptools-dc/\n"
 "POT-Creation-Date: 2026-12-08 22:39+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -18,129 +19,96 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: corptools_doctrine/api/auth.py:28 corptools_doctrine/api/doctrine.py:60
-#: corptools_doctrine/api/doctrine.py:129
-#: corptools_doctrine/api/doctrine.py:218
-#: corptools_doctrine/api/doctrine.py:241
-#: corptools_doctrine/api/doctrine.py:264 corptools_doctrine/api/manage.py:66
-#: corptools_doctrine/api/manage.py:115 corptools_doctrine/api/manage.py:184
-#: corptools_doctrine/api/manage.py:253 corptools_doctrine/api/manage.py:281
-#: corptools_doctrine/api/manage.py:327
 msgid "Permission Denied"
 msgstr ""
 
-#: corptools_doctrine/api/doctrine.py:269
-#: corptools_doctrine/api/doctrine.py:342 corptools_doctrine/api/manage.py:189
 msgid "Doctrine not found"
 msgstr ""
 
-#: corptools_doctrine/api/general.py:35
 msgid "Doctrines"
 msgstr ""
 
-#: corptools_doctrine/api/general.py:43
 msgid "Corporation Doctrines"
 msgstr ""
 
-#: corptools_doctrine/api/general.py:50
 msgid "Overview"
 msgstr ""
 
-#: corptools_doctrine/api/general.py:59
 msgid "Manage"
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:136
 msgid "Your skill plan is empty. Please add skills."
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:199
 msgid "Skill list with this name already exists"
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:211
 msgid "Order weight must be between 0 and 999"
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:265
 msgid "Doctrine deleted successfully."
 msgstr ""
 
-#: corptools_doctrine/api/manage.py:268
 msgid "Doctrine not found."
 msgstr ""
 
-#: corptools_doctrine/forms.py:52
 msgid "Skill list cannot be empty."
 msgstr ""
 
-#: corptools_doctrine/forms.py:75 corptools_doctrine/forms.py:85
 msgid "Line {}: Skill name cannot be empty"
 msgstr ""
 
-#: corptools_doctrine/forms.py:92
-msgid "Line {}: '{}' - Invalid format. Use 'Skill Name Level' (Level 1-5) or EVE localized format"
+msgid ""
+"Line {}: '{}' - Invalid format. Use 'Skill Name Level' (Level 1-5) or EVE "
+"localized format"
 msgstr ""
 
-#: corptools_doctrine/forms.py:147
-msgid "A skill plan with the name '{}' already exists. Please choose a different name."
+msgid ""
+"A skill plan with the name '{}' already exists. Please choose a different "
+"name."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:28
 #, python-brace-format
 msgid "{skill} is not a valid skill."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:34
 #, python-brace-format
 msgid "{skill} level must be an integer."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:38
 #, python-brace-format
 msgid "{skill} level must be between 0 and 5."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:42
 msgid "Please provide a valid skill list in JSON format."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:65
 msgid "Skill List"
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:66
 msgid "The skill list to be used for this skill checker."
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:72
 msgid "Category"
 msgstr ""
 
-#: corptools_doctrine/models/doctrine.py:73
 msgid "Category of the skill list, used for grouping."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:22
 msgid "Can access this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:25
 msgid "Can view Characters from own Corporation, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:29
 msgid "Can view Characters from own Alliance, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:31
 msgid "Can manage this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/models/general.py:34
 msgid "Gives full access to this app, Corp Tools Doctrine."
 msgstr ""
 
-#: corptools_doctrine/views.py:24
 msgid "Doctrine Checker"
 msgstr ""
