@@ -144,7 +144,7 @@ Then restart Alliance Auth. Check the [CHANGELOG](CHANGELOG.md) for breaking cha
 
 ## 🌍 Translations
 
-[![Translations](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-doctrine-checker/multi-auto.svg)](https://weblate.geuthur.de/engage/allianceauth/)
+[![Translations](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-dc/multi-auto.svg)](https://weblate.geuthur.de/engage/allianceauth/)
 
 Help translate AA Corp Tools Doctrine Checker into your language on [Weblate](https://weblate.geuthur.de/engage/allianceauth/).
 
