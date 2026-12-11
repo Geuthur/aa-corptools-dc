@@ -416,3 +416,24 @@
     overflow-y: auto;
     position: relative;
 }
+
+/* ═══ WIDE SCREENS ═════════════════════════════════════════════════════════ */
+
+/* Larger screens use more width than the 1280px of aa-geuthur-react, so the matrix shows more doctrines. */
+@media (width >= 1600px) {
+    .aa-corptools-dc .aa-react.container {
+        max-width: 1480px;
+    }
+}
+
+@media (width >= 1920px) {
+    .aa-corptools-dc .aa-react.container {
+        max-width: 1800px;
+    }
+}
+
+@media (width >= 2560px) {
+    .aa-corptools-dc .aa-react.container {
+        max-width: 2400px;
+    }
+}
