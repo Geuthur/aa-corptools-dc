@@ -13,7 +13,7 @@ See which of your characters are ready for which doctrine, and which skills are 
 [![Checks](https://github.com/Geuthur/aa-corptools-dc/actions/workflows/autotester.yml/badge.svg)](https://github.com/Geuthur/aa-corptools-dc/actions/workflows/autotester.yml)
 [![codecov](https://codecov.io/gh/Geuthur/aa-corptools-dc/graph/badge.svg?token=YfJSsDECUm)](https://codecov.io/gh/Geuthur/aa-corptools-dc)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/Geuthur/aa-corptools-dc/master.svg)](https://results.pre-commit.ci/latest/github/Geuthur/aa-corptools-dc/master)
-[![Translation status](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-doctrine-checker/svg-badge.svg)](https://weblate.geuthur.de/engage/allianceauth/)
+[![Translation status](https://weblate.geuthur.de/widget/allianceauth/aa-corptools-dc/svg-badge.svg)](https://weblate.geuthur.de/engage/allianceauth/)
 
 [Features](#-features) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Permissions](#-permissions) · [Settings](#%EF%B8%8F-settings) · [Updating](#-updating) · [Translations](#-translations)
 

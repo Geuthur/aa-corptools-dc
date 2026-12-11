@@ -28,6 +28,8 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [2.0.1] - 2026-12-11
+
 ### Changed
 
 - Wider pages on large screens (from 1600px), so the corporation matrix shows more doctrines
@@ -116,4 +118,5 @@ Section Order:
 
 [1.0.0]: https://github.com/Geuthur/aa-corptools-dc/compare/v...v1.0.0 "v1.0.0"
 [2.0.0]: https://github.com/Geuthur/aa-corptools-dc/compare/v1.0.0...v2.0.0 "v2.0.0"
-[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.0...HEAD "In Development"
+[2.0.1]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.0...v2.0.1 "v2.0.1"
+[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.1...HEAD "In Development"
