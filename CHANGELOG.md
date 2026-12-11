@@ -28,6 +28,10 @@ Section Order:
 
 <!-- Your changes go here -->
 
+### Changed
+
+- Wider pages on large screens (from 1600px), so the corporation matrix shows more doctrines
+
 ## [2.0.0] - 2026-12-09
 
 > [!WARNING]
