@@ -1,6 +1,6 @@
 """Initialize the app"""
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 __title__ = "AA Corp Tools Doctrine Checker"
 
 __esi_compatibility_date__ = "2026-08-18"
