@@ -28,6 +28,8 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [2.1.1] - 2026-12-20
+
 ### Fixed
 
 - Dark blue buttons have readable text in the light theme
@@ -134,4 +136,5 @@ Section Order:
 [2.0.0]: https://github.com/Geuthur/aa-corptools-dc/compare/v1.0.0...v2.0.0 "v2.0.0"
 [2.0.1]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.0...v2.0.1 "v2.0.1"
 [2.1.0]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.1...v2.1.0 "v2.1.0"
-[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.0...HEAD "In Development"
+[2.1.1]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.0...v2.1.1 "v2.1.1"
+[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.1...HEAD "In Development"
