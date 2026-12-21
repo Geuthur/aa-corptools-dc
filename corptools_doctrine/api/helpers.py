@@ -29,9 +29,7 @@ def get_manage_permission(
     # check access
     visible = Doctrine.objects.manage_to(request.user)
     if main_char not in visible:
-        account_chars = (
-            request.user.profile.main_character.character_ownership.user.character_ownerships.all()
-        )
+        account_chars = request.user.profile.main_character.character_ownership.user.character_ownerships.all()
         if main_char in account_chars:
             pass
         else:
@@ -56,9 +54,7 @@ def get_main_character(
     # check access
     visible = Doctrine.objects.visible_eve_characters(request.user)
     if main_char not in visible:
-        account_chars = (
-            request.user.profile.main_character.character_ownership.user.character_ownerships.all()
-        )
+        account_chars = request.user.profile.main_character.character_ownership.user.character_ownerships.all()
         if main_char in account_chars:
             pass
         else:

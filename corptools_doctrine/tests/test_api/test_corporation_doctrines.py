@@ -4,10 +4,6 @@
 import json
 from http import HTTPStatus
 
-# Third Party
-from evesde_factory.allianceauth import EveCharacterFactory
-from evesde_factory.eve_sde import ItemTypeFactory
-
 # Django
 from django.urls import reverse
 
@@ -17,6 +13,8 @@ from allianceauth.eveonline.models import EveCorporationInfo
 # Alliance Auth (External Libs)
 from corptools.models.skills import Skill as CharacterSkill
 from corptools.models.skills import SkillList
+from evesde_factory.allianceauth import EveCharacterFactory
+from evesde_factory.eve_sde import ItemTypeFactory
 
 # AA CorpTools Doctrine
 from corptools_doctrine.api import schema

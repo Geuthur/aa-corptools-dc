@@ -4,7 +4,7 @@
 import re
 from http import HTTPStatus
 
-# Third Party
+# Alliance Auth (External Libs)
 from evesde_factory.allianceauth import EveCorporationInfoFactory
 
 # AA CorpTools Doctrine

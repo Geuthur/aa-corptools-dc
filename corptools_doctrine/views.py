@@ -15,9 +15,7 @@ from corptools_doctrine import __version__
 
 @login_required
 @permissions_required(["corptools_doctrine.basic_access"])
-def react_base(
-    request: WSGIRequest, *args, **kwargs
-):  # pylint: disable=unused-argument
+def react_base(request: WSGIRequest, *args, **kwargs):  # pylint: disable=unused-argument
     """React Frontend SPA Base View."""
     context = {
         "app_name": "corptools_doctrine",
