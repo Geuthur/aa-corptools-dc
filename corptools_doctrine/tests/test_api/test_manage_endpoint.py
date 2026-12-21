@@ -5,9 +5,6 @@ import json
 from http import HTTPStatus
 from unittest.mock import patch
 
-# Third Party
-from evesde_factory.allianceauth import EveCharacterFactory
-
 # Django
 from django.urls import reverse
 
@@ -17,6 +14,7 @@ from allianceauth.eveonline.models import EveCorporationInfo
 # Alliance Auth (External Libs)
 from corptools.models.audits import CharacterAudit as Character
 from corptools.models.skills import SkillList
+from evesde_factory.allianceauth import EveCharacterFactory
 
 # AA CorpTools Doctrine
 from corptools_doctrine.models import Doctrine

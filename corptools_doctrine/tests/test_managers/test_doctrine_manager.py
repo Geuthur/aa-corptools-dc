@@ -3,15 +3,14 @@
 # Standard Library
 import json
 
-# Third Party
-# AA EVE SDE Factory
-from evesde_factory.utils import add_permission_to_user
-
 # Alliance Auth
 from allianceauth.eveonline.models import EveCorporationInfo
 
 # Alliance Auth (External Libs)
 from corptools.models.skills import SkillList
+
+# AA EVE SDE Factory
+from evesde_factory.utils import add_permission_to_user
 
 # AA CorpTools Doctrine
 from corptools_doctrine.models import Doctrine

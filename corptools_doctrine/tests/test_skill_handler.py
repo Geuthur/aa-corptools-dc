@@ -1,12 +1,10 @@
 # Standard Library
 import json
 
-# Third Party
-from evesde_factory.eve_sde import ItemTypeFactory
-
 # Alliance Auth (External Libs)
 from corptools.models.skills import Skill as CharacterSkill
 from corptools.models.skills import SkillList
+from evesde_factory.eve_sde import ItemTypeFactory
 
 # AA CorpTools Doctrine
 from corptools_doctrine.helpers.skill_handler import SkillListHandler
