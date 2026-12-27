@@ -28,13 +28,15 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [2.1.2] - 2026-12-27
+
 ### Changed
 
-- [CHANGE] ESI compatibility date raised to `2026-11-19`
-- [CHANGE] The development tool `i18next-scanner` uses the i18next version of the app instead of its own i18next 23
-- [CHANGE] The translation scanner strips TypeScript with Vite; the unmaintained `i18next-scanner-typescript` is removed
-- [CHANGE] CI: pull requests test the required combinations and Python 3.14 (6 jobs instead of 16); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
-- [CHANGE] Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
+- ESI compatibility date raised to `2026-11-19`
+- The development tool `i18next-scanner` uses the i18next version of the app instead of its own i18next 23
+- The translation scanner strips TypeScript with Vite; the unmaintained `i18next-scanner-typescript` is removed
+- CI: pull requests test the required combinations and Python 3.14 (6 jobs instead of 16); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
+- Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
 
 ## [2.1.1] - 2026-12-20
 
@@ -145,4 +147,5 @@ Section Order:
 [2.0.1]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.0...v2.0.1 "v2.0.1"
 [2.1.0]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.0.1...v2.1.0 "v2.1.0"
 [2.1.1]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.0...v2.1.1 "v2.1.1"
-[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.1...HEAD "In Development"
+[2.1.2]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.1...v2.1.2 "v2.1.2"
+[in development]: https://github.com/Geuthur/aa-corptools-dc/compare/v2.1.2...HEAD "In Development"
