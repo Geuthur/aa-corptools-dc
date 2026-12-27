@@ -30,6 +30,7 @@ Section Order:
 
 ### Changed
 
+- [CHANGE] ESI compatibility date raised to `2026-11-19`
 - [CHANGE] The development tool `i18next-scanner` uses the i18next version of the app instead of its own i18next 23
 - [CHANGE] The translation scanner strips TypeScript with Vite; the unmaintained `i18next-scanner-typescript` is removed
 - [CHANGE] CI: pull requests test the required combinations and Python 3.14 (6 jobs instead of 16); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests

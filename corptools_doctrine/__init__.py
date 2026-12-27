@@ -3,7 +3,7 @@
 __version__ = "2.1.1"
 __title__ = "AA Corp Tools Doctrine Checker"
 
-__esi_compatibility_date__ = "2026-08-18"
+__esi_compatibility_date__ = "2026-11-19"
 __package_name__ = "aa-corptools-dc"
 __app_name__ = "corptools_doctrine"
 __app_name_useragent__ = "AA-Corp-Tools-Doctrine-Checker"
